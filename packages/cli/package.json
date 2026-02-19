@@ -75,7 +75,7 @@
     "iconv-lite": "0.7.0",
     "node-fetch": "2.7.0",
     "semver": "7.7.2",
-    "tar": "7.4.3"
+    "tar": "7.5.8"
   },
   "devDependencies": {
     "@medplum/fhirtypes": "4.3.11",

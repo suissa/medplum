@@ -50,7 +50,7 @@
     "@medplum/core": "4.3.11",
     "@medplum/definitions": "4.3.11",
     "@medplum/fhir-router": "4.3.11",
-    "@modelcontextprotocol/sdk": "1.17.4",
+    "@modelcontextprotocol/sdk": "1.26.0",
     "@opentelemetry/exporter-metrics-otlp-proto": "0.203.0",
     "@opentelemetry/exporter-trace-otlp-proto": "0.203.0",
     "@opentelemetry/instrumentation-dataloader": "0.21.1",
