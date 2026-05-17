@@ -46,7 +46,7 @@
     "dotenv": "17.2.1",
     "esbuild": "0.25.9",
     "fast-glob": "3.3.3",
-    "fast-xml-parser": "5.2.5",
+    "fast-xml-parser": "5.7.0",
     "form-data": "4.0.4",
     "node-fetch": "2.7.0",
     "pdfmake": "0.2.20",
