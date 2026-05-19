@@ -26,7 +26,7 @@
     "@medplum/core": "4.3.11",
     "@medplum/react": "4.3.11",
     "@next/bundle-analyzer": "15.5.2",
-    "next": "15.5.2",
+    "next": "15.5.18",
     "react": "19.1.1",
     "react-dom": "19.1.1",
     "rfc6902": "5.1.2"
